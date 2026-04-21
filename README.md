@@ -18,6 +18,9 @@
         "Insomnia",
         "Requests"
       ],
+      "load_testing": [
+        "k6"
+      ],
       "test_management": [
         "YouTrack"
       ],
