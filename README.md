@@ -38,7 +38,7 @@
     "learning": [
       "DevOps", 
       "Test Automation",
-      "MLOps"
+      "ML/AI"
     ]
   },
   "contact": {
