@@ -11,7 +11,8 @@
     ],
     "testing_frameworks": [
       "Selenium", 
-      "PyTest"
+      "PyTest",
+      "Appium"
     ],
     "tools": {
       "api_testing": [
