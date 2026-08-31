@@ -12,7 +12,8 @@
     "testing_frameworks": [
       "Selenium", 
       "PyTest",
-      "Appium"
+      "Appium",
+      "Playwright"
     ],
     "tools": {
       "api_testing": [
