@@ -2,7 +2,7 @@
 {
   "developer": {
     "name": "Dorian Sobierański",
-    "role": "Computer Science Student, QA Engineer",
+    "role": "Computer Science Student, QA Engineer, Aspiring ML/Cloud Engineer",
     "location": "Szczecin, Poland"
   },
   "tech_stack": {
